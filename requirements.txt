@@ -1,0 +1,2 @@
+# No external dependencies needed for MVP
+# We use Python standard library only
